@@ -1,0 +1,25 @@
+{
+  "name": "@labs/single-spa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost --port 5175 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host localhost --port 5175 --strictPort"
+  },
+  "dependencies": {
+    "single-spa": "^6.0.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5",
+    "@vitejs/plugin-react": "^4.4.1",
+    "@vitejs/plugin-vue": "^5.2.3"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
